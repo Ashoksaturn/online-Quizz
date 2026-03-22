@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Online Quiz Maker</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+    <!-- Google Fonts: Poppins & Roboto Slab -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<body>
+	<nav>
+		<span id="welcome-user"></span>
+		<button id="nav-home">Home</button>
+		<button id="nav-create">Create Quiz</button>
+		<button id="nav-list">Browse Quizzes</button>
+		<button id="nav-login">Login</button>
+		<button id="nav-register">Register</button>
+		<button id="nav-logout" style="display:none">Logout</button>
+	</nav>
+
+	<!-- Home Page -->
+	<div id="home-page" class="page">
+		<h1>Welcome to the Online Quiz Maker!</h1>
+		<p>Create quizzes, take quizzes, and challenge your friends.</p>
+	</div>
+
+	<!-- Quiz Creation Page -->
+	<div id="create-page" class="page" style="display:none">
+		<h2>Create a New Quiz</h2>
+		<form id="quiz-form">
+			<label>Quiz Title: <input type="text" name="title" required></label><br><br>
+			<div id="question-list"></div>
+			<h3>Add Question</h3>
+			<form id="question-form" onsubmit="return false;">
+				<input type="text" id="question-text" placeholder="Question" required><br>
+				<input type="text" id="option1" placeholder="Option 1" required>
+				<input type="text" id="option2" placeholder="Option 2" required><br>
+				<input type="text" id="option3" placeholder="Option 3" required>
+				<input type="text" id="option4" placeholder="Option 4" required><br>
+				Correct:
+				<label><input type="radio" name="correct-option" value="0" required>1</label>
+				<label><input type="radio" name="correct-option" value="1">2</label>
+				<label><input type="radio" name="correct-option" value="2">3</label>
+				<label><input type="radio" name="correct-option" value="3">4</label>
+				<button type="button" id="add-question-btn">Add Question</button>
+			</form>
+			<br>
+			<button type="submit">Save Quiz</button>
+		</form>
+	</div>
+
+	<!-- Quiz Listing Page -->
+	<div id="list-page" class="page" style="display:none">
+		<h2>Available Quizzes</h2>
+		<ul id="quiz-list"></ul>
+	</div>
+
+	<!-- Quiz Taking Page -->
+	<div id="take-page" class="page" style="display:none">
+		<div id="quiz-question"></div>
+		<div id="quiz-options"></div>
+		<button id="quiz-next-btn">Next</button>
+	</div>
+
+	<!-- Quiz Results Page -->
+	<div id="results-page" class="page" style="display:none">
+		<div id="quiz-results"></div>
+	</div>
+
+	<!-- Login Page -->
+	<div id="login-page" class="page" style="display:none">
+		<h2>Login</h2>
+		<form id="login-form">
+			<input type="text" name="username" placeholder="Username" required><br>
+			<input type="password" name="password" placeholder="Password" required><br>
+			<button type="submit">Login</button>
+		</form>
+	</div>
+
+	<!-- Register Page -->
+	<div id="register-page" class="page" style="display:none">
+		<h2>Register</h2>
+		<form id="register-form">
+			<input type="text" name="username" placeholder="Username" required><br>
+			<input type="password" name="password" placeholder="Password" required><br>
+			<button type="submit">Register</button>
+		</form>
+	</div>
+
+	<script src="quiz.js"></script>
+</body>
+</html>

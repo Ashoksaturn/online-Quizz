@@ -1,0 +1,242 @@
+body {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	margin: 0;
+	background: #f7f7fa;
+	color: #222;
+}
+
+nav {
+	background: #4f8cff;
+	color: #fff;
+	padding: 1em;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5em;
+}
+nav button {
+	background: #fff;
+		body {
+			font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+			margin: 0;
+			color: #222;
+			background: linear-gradient(120deg, #f7f7fa 0%, #e0eaff 100%);
+			min-height: 100vh;
+			transition: background 0.5s;
+			position: relative;
+			/* Aesthetic floating shapes */
+			overflow-x: hidden;
+		}
+
+		body::before, body::after {
+			content: '';
+			position: fixed;
+			z-index: 0;
+			border-radius: 50%;
+			opacity: 0.18;
+			pointer-events: none;
+		}
+		body::before {
+			width: 600px;
+			height: 600px;
+			background: radial-gradient(circle at 30% 20%, #ffb6b9 0%, #f7f7fa 80%);
+			top: -200px;
+			left: -200px;
+		}
+		body::after {
+			width: 500px;
+			height: 500px;
+			background: radial-gradient(circle at 80% 80%, #b5ead7 0%, #e0eaff 80%);
+			bottom: -150px;
+			right: -150px;
+		}
+	color: #0552e2;
+	border: none;
+	border-radius: 4px;
+	padding: 0.5em 1em;
+	margin-right: 0.5em;
+	cursor: pointer;
+	font-weight: 500;
+	transition: background 0.2s, color 0.2s;
+}
+	.page {
+		max-width: 500px;
+		margin: 2em auto;
+		background: rgba(148, 3, 3, 0.92);
+		border-radius: 18px;
+		box-shadow: 0 4px 24px rgba(79,140,255,0.10), 0 1.5px 8px rgba(0,0,0,0.07);
+		padding: 2.5em 2em;
+		display: block;
+		position: relative;
+		z-index: 1;
+		backdrop-filter: blur(2px);
+	}
+	#home-page.page {
+		background: linear-gradient(135deg, #fffbe7 0%, #ffe6e6 100%, #f7e8ff 100%);
+		box-shadow: 0 4px 32px #ffe6e6a0;
+	}
+	#create-page.page {
+		background: linear-gradient(135deg, #e6f7ff 0%, #e6ffe6 60%, #f7e8ff 100%);
+		box-shadow: 0 4px 32px #e6ffe6a0;
+	}
+	#list-page.page {
+		background: linear-gradient(135deg, #f0e6ff 0%, #e6f0ff 60%, #ffe6f7 100%);
+		box-shadow: 0 4px 32px #f0e6ffa0;
+	}
+	#take-page.page {
+		background: linear-gradient(135deg, #fff0f6 0%, #e6f7ff 60%, #b5ead7 100%);
+		box-shadow: 0 4px 32px #fff0f6a0;
+	}
+	#results-page.page {
+		background: linear-gradient(135deg, #e6ffe6 0%, #f0fff0 60%, #e6f0ff 100%);
+		box-shadow: 0 4px 32px #e6ffe6a0;
+	}
+	#login-page.page {
+		background: linear-gradient(135deg, #e6f0ff 0%, #e6fff7 60%, #ffe6e6 100%);
+		box-shadow: 0 4px 32px #e6f0ffa0;
+	}
+	#register-page.page {
+		background: linear-gradient(135deg, #fff0e6 0%, #ffe6f7 60%, #e6f7ff 100%);
+		box-shadow: 0 4px 32px #fff0e6a0;
+	}
+	margin-right: auto;
+	font-weight: bold;
+
+	h1, h2, h3 {
+		color: #4f8cff;
+		font-family: 'Roboto Slab', 'Poppins', serif;
+		letter-spacing: 0.5px;
+	}
+
+.page {
+	max-width: 500px;
+	margin: 2em auto;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+	padding: 2em;
+	display: block;
+	form input[type="text"],
+	form input[type="password"] {
+		width: 90%;
+		padding: 0.5em;
+		margin: 0.5em 0;
+		border: 1.5px solid #b5ead7;
+		border-radius: 8px;
+		font-size: 1em;
+		background: #f7f7fa;
+		font-family: 'Poppins', Arial, sans-serif;
+		transition: border 0.2s;
+	}
+	form input[type="text"]:focus,
+	form input[type="password"]:focus {
+		border: 1.5px solid #4f8cff;
+		outline: none;
+	}
+	position: relative;
+	z-index: 1;
+}
+
+body {
+	/* Subtle animated gradient background */
+	background: linear-gradient(120deg, #f7f7fa 0%, #e0eaff 100%);
+	min-height: 100vh;
+	transition: background 0.5s;
+}
+
+	form button, #add-question-btn, #quiz-next-btn {
+		background: linear-gradient(90deg, #4f8cff 60%, #b5ead7 100%);
+		color: #fff;
+		border: none;
+		border-radius: 8px;
+		padding: 0.5em 1.5em;
+		margin-top: 1em;
+		font-size: 1em;
+		font-family: 'Poppins', Arial, sans-serif;
+		cursor: pointer;
+		box-shadow: 0 2px 8px #4f8cff22;
+		transition: background 0.2s, box-shadow 0.2s;
+	}
+/* Unique backgrounds for each main page */
+#home-page.page {
+	background: linear-gradient(135deg, #fffbe7 0%, #ffe6e6 100%);
+	form button:hover, #add-question-btn:hover, #quiz-next-btn:hover {
+		background: linear-gradient(90deg, #2563c9 60%, #b5ead7 100%);
+		box-shadow: 0 4px 16px #2563c922;
+	}
+}
+#create-page.page {
+	background: linear-gradient(135deg, #e6f7ff 0%, #e6ffe6 100%);
+}
+#list-page.page {
+	background: linear-gradient(135deg, #f0e6ff 0%, #e6f0ff 100%);
+}
+#take-page.page {
+	background: linear-gradient(135deg, #fff0f6 0%, #e6f7ff 100%);
+}
+#results-page.page {
+	background: linear-gradient(135deg, #e6ffe6 0%, #f0fff0 100%);
+}
+#login-page.page {
+	background: linear-gradient(135deg, #e6f0ff 0%, #e6fff7 100%);
+}
+#register-page.page {
+	background: linear-gradient(135deg, #fff0e6 0%, #ffe6f7 100%);
+}
+h1, h2, h3 {
+	color: #4f8cff;
+}
+form input[type="text"],
+form input[type="password"] {
+	width: 90%;
+	padding: 0.5em;
+	margin: 0.5em 0;
+	border: 1px solid #bbb;
+	border-radius: 4px;
+	font-size: 1em;
+}
+form button, #add-question-btn, #quiz-next-btn {
+	background: #4f8cff;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	padding: 0.5em 1.2em;
+	margin-top: 1em;
+	font-size: 1em;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+form button:hover, #add-question-btn:hover, #quiz-next-btn:hover {
+	background: #2563c9;
+}
+#question-list li {
+	margin-bottom: 0.5em;
+}
+#quiz-list li {
+	margin-bottom: 1em;
+	padding: 0.5em;
+	background: #f0f6ff;
+	border-radius: 4px;
+}
+#quiz-list button {
+	margin-left: 1em;
+}
+#quiz-results {
+	background: #f0f6ff;
+	border-radius: 6px;
+	padding: 1em;
+}
+@media (max-width: 600px) {
+	.page {
+		padding: 1em;
+		margin: 1em 0.5em;
+	}
+	nav {
+		flex-direction: column;
+		gap: 0.5em;
+	}
+	form input[type="text"],
+	form input[type="password"] {
+		width: 100%;
+	}
+}
